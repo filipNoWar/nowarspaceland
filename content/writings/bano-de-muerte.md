@@ -1,0 +1,5 @@
+Baño de muerte
+
+Ahora la noche me engulle a pleno sol del mediodía, Simón. Si vieras que me arrastra feo y largo, y me retuerce lo poco de hombre que me queda. Sí. Y ya por ratos pierdo la mirada y se va no sé dónde, aunque regresa igual que siempre. Como un eco vuelve pronto pero sin demasiada vida. Cuando se marcha me lleva con ella y me resta tiempo de vivir, me arrebata mis preciadas memorias y que cosas que pasan, Simón. Ya no es como antes de que se fuera para donde nadie vuelve nunca. Una desventurada locura. No como esas que te ponen a hacer de creativo o siembran la pasión a borbollones. Nada de eso. Nada de nada. Su naturaleza es impaciente y su poder esteriliza la palabra, la divide, la clasifica. Vaya enfermedad. Habrá que curarse de ella tan pronto me levante de su sueño. Despertar es siempre cuestión de voluntad y de memoria, hoy recordé eso, Simón.
+
+Ciudad del olvido, capital de la farsa y los eufemismos. Un delirante amanecer antes del vuelo. Bugalagrande, 18 de Junio de 2024.

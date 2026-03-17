@@ -1,0 +1,283 @@
+@import "tailwindcss";
+
+/* ─────────────────────────────────────────
+   Tailwind v4 — design tokens
+───────────────────────────────────────── */
+@theme {
+  /* Colors — reference CSS custom properties set by theme classes */
+  --color-background:       hsl(var(--background));
+  --color-foreground:       hsl(var(--foreground));
+  --color-card:             hsl(var(--card));
+  --color-card-foreground:  hsl(var(--card-foreground));
+  --color-primary:          hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  --color-muted:            hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-accent:           hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-border:           hsl(var(--border));
+  --color-input:            hsl(var(--input));
+
+  /* Border radius */
+  --radius-lg: var(--radius);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-sm: calc(var(--radius) - 4px);
+}
+
+/* Custom font utilities — reference CSS vars set by font switcher classes */
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+  .font-body {
+    font-family: var(--font-body);
+  }
+}
+
+/* ─────────────────────────────────────────
+   Base
+───────────────────────────────────────── */
+:root {
+  --radius: 0.5rem;
+  font-size: 18px;
+
+  /* Fallback values (sage dark) */
+  --background:       60 2% 23%;
+  --foreground:       75 8% 82%;
+  --card:             80 4% 27%;
+  --card-foreground:  75 8% 82%;
+  --border:           90 5% 38%;
+  --input:            90 5% 38%;
+  --primary:          82 15% 63%;
+  --primary-foreground: 60 2% 23%;
+  --muted:            80 4% 32%;
+  --muted-foreground: 75 5% 68%;
+  --accent:           82 15% 63%;
+  --accent-foreground: 60 2% 23%;
+  --surface-glass:    rgba(59, 60, 59, 0.6);
+  --blur-glass:       12px;
+
+  /* Fallback font (Cormorant) */
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body:    'Lora', Georgia, serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  font-family: var(--font-body);
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ─────────────────────────────────────────
+   Temas de color — 8 temas
+───────────────────────────────────────── */
+
+/* ── Warm Neutral — Dark ── */
+.theme-warm-neutral-dark {
+  --background:       0 5% 36%;
+  --foreground:       0 20% 87%;
+  --card:             0 8% 42%;
+  --card-foreground:  0 20% 87%;
+  --border:           0 10% 55%;
+  --input:            0 10% 55%;
+  --primary:          0 12% 70%;
+  --primary-foreground: 0 5% 30%;
+  --muted:            0 6% 45%;
+  --muted-foreground: 0 10% 75%;
+  --accent:           0 12% 70%;
+  --accent-foreground: 0 5% 30%;
+  --surface-glass:    rgba(120, 110, 107, 0.55);
+  --blur-glass:       12px;
+}
+
+/* ── Warm Neutral — Light ── */
+.theme-warm-neutral-light {
+  --background:       0 20% 87%;
+  --foreground:       0 5% 30%;
+  --card:             0 16% 82%;
+  --card-foreground:  0 5% 30%;
+  --border:           0 10% 65%;
+  --input:            0 10% 65%;
+  --primary:          0 10% 55%;
+  --primary-foreground: 0 20% 87%;
+  --muted:            0 16% 78%;
+  --muted-foreground: 0 8% 45%;
+  --accent:           0 10% 55%;
+  --accent-foreground: 0 20% 87%;
+  --surface-glass:    rgba(222, 214, 214, 0.6);
+  --blur-glass:       12px;
+}
+
+/* ── Golden Earth — Dark ── */
+.theme-golden-dark {
+  --background:       43 17% 20%;
+  --foreground:       43 32% 80%;
+  --card:             43 20% 24%;
+  --card-foreground:  43 32% 80%;
+  --border:           43 25% 30%;
+  --input:            43 25% 30%;
+  --primary:          43 35% 58%;
+  --primary-foreground: 43 17% 20%;
+  --muted:            43 18% 27%;
+  --muted-foreground: 43 28% 68%;
+  --accent:           43 35% 58%;
+  --accent-foreground: 43 17% 20%;
+  --surface-glass:    rgba(60, 56, 42, 0.6);
+  --blur-glass:       12px;
+}
+
+/* ── Golden Earth — Light ── */
+.theme-golden-light {
+  --background:       43 32% 80%;
+  --foreground:       43 17% 20%;
+  --card:             43 30% 74%;
+  --card-foreground:  43 17% 20%;
+  --border:           43 32% 60%;
+  --input:            43 32% 60%;
+  --primary:          43 30% 40%;
+  --primary-foreground: 43 32% 80%;
+  --muted:            43 28% 72%;
+  --muted-foreground: 43 25% 35%;
+  --accent:           43 30% 40%;
+  --accent-foreground: 43 32% 80%;
+  --surface-glass:    rgba(204, 191, 142, 0.55);
+  --blur-glass:       12px;
+}
+
+/* ── Forest — Dark ── */
+.theme-forest-dark {
+  --background:       150 17% 21%;
+  --foreground:       83 35% 68%;
+  --card:             140 20% 24%;
+  --card-foreground:  83 35% 68%;
+  --border:           120 25% 30%;
+  --input:            120 25% 30%;
+  --primary:          90 42% 56%;
+  --primary-foreground: 150 17% 21%;
+  --muted:            145 18% 27%;
+  --muted-foreground: 87 38% 60%;
+  --accent:           90 42% 56%;
+  --accent-foreground: 150 17% 21%;
+  --surface-glass:    rgba(43, 61, 48, 0.6);
+  --blur-glass:       12px;
+}
+
+/* ── Forest — Light ── */
+.theme-forest-light {
+  --background:       83 35% 68%;
+  --foreground:       150 17% 21%;
+  --card:             87 38% 60%;
+  --card-foreground:  150 17% 21%;
+  --border:           90 35% 46%;
+  --input:            90 35% 46%;
+  --primary:          113 30% 28%;
+  --primary-foreground: 83 35% 68%;
+  --muted:            87 32% 58%;
+  --muted-foreground: 130 20% 28%;
+  --accent:           113 30% 28%;
+  --accent-foreground: 83 35% 68%;
+  --surface-glass:    rgba(181, 204, 143, 0.55);
+  --blur-glass:       12px;
+}
+
+/* ── Sage Stone — Dark ── */
+.theme-sage-dark {
+  --background:       60 2% 23%;
+  --foreground:       75 8% 82%;
+  --card:             80 4% 27%;
+  --card-foreground:  75 8% 82%;
+  --border:           90 5% 38%;
+  --input:            90 5% 38%;
+  --primary:          82 15% 63%;
+  --primary-foreground: 60 2% 23%;
+  --muted:            80 4% 32%;
+  --muted-foreground: 75 5% 68%;
+  --accent:           82 15% 63%;
+  --accent-foreground: 60 2% 23%;
+  --surface-glass:    rgba(59, 60, 59, 0.6);
+  --blur-glass:       12px;
+}
+
+/* ── Sage Stone — Light ── */
+.theme-sage-light {
+  --background:       75 12% 88%;
+  --foreground:       60 2% 23%;
+  --card:             75 8% 82%;
+  --card-foreground:  60 2% 23%;
+  --border:           90 5% 68%;
+  --input:            90 5% 68%;
+  --primary:          90 6% 44%;
+  --primary-foreground: 75 12% 88%;
+  --muted:            75 8% 75%;
+  --muted-foreground: 60 2% 38%;
+  --accent:           90 6% 44%;
+  --accent-foreground: 75 12% 88%;
+  --surface-glass:    rgba(214, 222, 203, 0.55);
+  --blur-glass:       12px;
+}
+
+/* ─────────────────────────────────────────
+   Combinaciones de fuente — 4 opciones
+───────────────────────────────────────── */
+.font-cormorant {
+  --font-display: 'Cormorant Garamond', Georgia, serif;
+  --font-body:    'Lora', Georgia, serif;
+}
+.font-capriola {
+  --font-display: 'Capriola', sans-serif;
+  --font-body:    'Lora', Georgia, serif;
+}
+.font-syne {
+  --font-display: 'Syne', sans-serif;
+  --font-body:    'DM Sans', sans-serif;
+}
+.font-playfair {
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body:    'Lora', Georgia, serif;
+}
+
+/* ─────────────────────────────────────────
+   Utilidades globales
+───────────────────────────────────────── */
+@layer utilities {
+  .glass {
+    background: var(--surface-glass);
+    backdrop-filter: blur(var(--blur-glass));
+    -webkit-backdrop-filter: blur(var(--blur-glass));
+    border: 1px solid hsl(var(--border) / 0.4);
+  }
+
+  .prose-escritos {
+    max-width: 65ch;
+    line-height: 1.8;
+    font-family: var(--font-body);
+  }
+}
+
+/* Estilos para el HTML renderizado de escritos */
+.writing-body h1,
+.writing-body h2,
+.writing-body h3 {
+  font-family: var(--font-display);
+  margin-top: 2rem;
+  margin-bottom: 0.75rem;
+  line-height: 1.2;
+}
+
+.writing-body p {
+  margin-bottom: 1.25rem;
+}
+
+.writing-body em {
+  font-style: italic;
+}
+
+.writing-body strong {
+  font-weight: 600;
+}
